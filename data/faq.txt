@@ -1,0 +1,10 @@
+Frequently Asked Questions (FAQ):
+
+Q: How do I reset my account password?
+A: Go to the main account settings page and click the "Reset Password" button. You will receive an automated email with a secure, temporary link valid for 30 minutes.
+
+Q: How do I change my registered email address?
+A: You can update your email address in the 'Profile Info' section of your dashboard. A verification link will be sent to the new email address before the change takes effect.
+
+Q: How do I cancel my current subscription?
+A: All subscription cancellations must be reviewed and processed by our billing team to ensure data safety. Please submit a formal cancellation request through your user dashboard.

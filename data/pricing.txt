@@ -1,0 +1,8 @@
+ABC Technologies Pricing and Subscription Plans:
+
+- Basic Plan: $29/month. Includes core business management features, up to 3 user accounts, and standard email support (48-hour response time).
+- Pro Plan: $79/month. Includes everything in Basic, plus priority support (24-hour response time), advanced analytics reporting, up to 10 user accounts, and full API access.
+- Enterprise Plan: Custom pricing. Contact our sales team for a tailored quote. Includes unlimited users, a dedicated account manager, and 24/7 phone support.
+
+Billing & Refunds:
+We accept all major credit cards and PayPal. Refunds are only available within the first 14 days of starting a new annual subscription. Monthly plans are non-refundable.

@@ -1,0 +1,5 @@
+Technical Support, Troubleshooting & System Requirements:
+
+- Supported Browsers: For the best experience, please use the latest versions of Google Chrome, Mozilla Firefox, or Microsoft Edge. Safari is supported but may lack some advanced dashboard rendering features.
+- Application Crashes on File Upload: This is a known issue affecting version 2.1 of our software. Please update your application to version 2.2. If you cannot update, ensure your file size is strictly under 50MB and formatted as a PDF or JPG.
+- Login Problems & SSO: If you are stuck on the login screen, first try clearing your browser cache and cookies. If you forgot your credentials, use the 'Forgot Password' link. For Enterprise users experiencing SSO (Single Sign-On) failures, please contact your internal IT administrator first.

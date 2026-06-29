@@ -1,0 +1,5 @@
+ABC Technologies Official Company Policies:
+
+1. Escalations: All permanent account closures and requests for financial compensation must be escalated to a senior support manager for review. Tier 1 agents cannot process these requests.
+2. Refund Processing: If a refund for an annual subscription is approved, the funds will be processed and returned to the original payment method within 5-7 business days.
+3. Service Level Agreement (SLA): We strive to maintain a 99.9% uptime for all cloud services. Planned maintenance windows will be announced at least 48 hours in advance via email to all active account administrators.
